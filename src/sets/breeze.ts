@@ -6,13 +6,13 @@ export const breezeSet: IconSetDefinition = {
   source: {
     type: 'git',
     url: 'https://github.com/KDE/breeze-icons.git',
-    ref: 'v6.32.0',
+    ref: 'v6.33.0',
     subDir: 'icons',
     tagPattern: '^v6\\.\\d+\\.\\d+$',
   },
   info: {
     name: 'KDE Breeze',
-    version: '6.32.0',
+    version: '6.33.0',
     author: {
       name: 'KDE Visual Design Group',
       url: 'https://invent.kde.org/frameworks/breeze-icons',
@@ -54,7 +54,7 @@ export const breezeSet: IconSetDefinition = {
   },
   package: {
     name: '@iconify-hub/breeze',
-    version: '6.32.0',
+    version: '6.33.0',
     description: 'Unofficial KDE Breeze icon set in Iconify JSON format',
     keywords: ['kde', 'breeze', 'plasma', 'desktop', 'linux'],
   },

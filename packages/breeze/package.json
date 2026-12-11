@@ -1,8 +1,8 @@
 {
 	"name": "@iconify-hub/breeze",
 	"description": "Unofficial KDE Breeze icon set in Iconify JSON format",
-	"version": "6.32.0",
-	"iconSetVersion": "6.32.0",
+	"version": "6.33.0",
+	"iconSetVersion": "6.33.0",
 	"main": "index.js",
 	"module": "index.mjs",
 	"types": "index.d.ts",

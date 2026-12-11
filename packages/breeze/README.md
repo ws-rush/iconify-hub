@@ -3,8 +3,8 @@
 Unofficial Iconify dataset for **KDE Breeze**.
 
 - **Icon Prefix:** `breeze`
-- **Total Icons:** 3422
-- **Version:** 6.32.0
+- **Total Icons:** 3424
+- **Version:** 6.33.0
 - **License:** [LGPL-3.0](https://invent.kde.org/frameworks/breeze-icons/-/blob/master/COPYING.LIB)
 - **Author:** [KDE Visual Design Group](https://invent.kde.org/frameworks/breeze-icons)
 
@@ -108,7 +108,7 @@ Optimized SVG files are provided directly in `svg/`:
 
 ## Categories
 
-- **Actions** (1959 icons)
+- **Actions** (1961 icons)
 - **Animations** (1 icons)
 - **Applets** (13 icons)
 - **Apps** (45 icons)

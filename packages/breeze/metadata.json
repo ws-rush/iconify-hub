@@ -1017,6 +1017,8 @@
 			"license",
 			"lighttable",
 			"lighttableadd",
+			"like",
+			"like-liked",
 			"lilypond",
 			"linear",
 			"lines-connector",

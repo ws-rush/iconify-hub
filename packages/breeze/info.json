@@ -1,8 +1,8 @@
 {
 	"prefix": "breeze",
 	"name": "KDE Breeze",
-	"total": 3422,
-	"version": "6.32.0",
+	"total": 3424,
+	"version": "6.33.0",
 	"author": {
 		"name": "KDE Visual Design Group",
 		"url": "https://invent.kde.org/frameworks/breeze-icons"
